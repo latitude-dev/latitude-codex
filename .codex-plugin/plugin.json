@@ -8,7 +8,7 @@
     "url": "https://latitude.so"
   },
   "homepage": "https://latitude.so",
-  "repository": "https://github.com/latitude-dev/mcps",
+  "repository": "https://github.com/latitude-dev/latitude-codex",
   "license": "MIT",
   "keywords": [
     "latitude",
@@ -28,7 +28,7 @@
     "websiteURL": "https://latitude.so",
     "privacyPolicyURL": "https://latitude.so/privacy",
     "termsOfServiceURL": "https://latitude.so/terms",
-    "brandColor": "#0F172A",
+    "brandColor": "#007fff",
     "composerIcon": "./assets/icon-light.png",
     "logo": "./assets/icon-light.png"
   }
