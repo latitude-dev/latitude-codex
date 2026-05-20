@@ -1,0 +1,35 @@
+{
+  "name": "latitude",
+  "version": "0.1.0",
+  "description": "Open-source AI agent monitoring platform. Full observability into what's failing in production. Discover underlying issues, get alerts when something breaks and verify your fix worked.",
+  "author": {
+    "name": "Latitude",
+    "email": "hello@latitude.so",
+    "url": "https://latitude.so"
+  },
+  "homepage": "https://latitude.so",
+  "repository": "https://github.com/latitude-dev/mcps",
+  "license": "MIT",
+  "keywords": [
+    "latitude",
+    "mcp",
+    "observability",
+    "ai-agents",
+    "monitoring",
+    "tracing"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Latitude",
+    "shortDescription": "Open-source AI agent monitoring — full observability into what's failing in production.",
+    "longDescription": "Connects Codex to your Latitude workspace via the Latitude MCP server. Once authorized, Codex can read and manage projects, members, keys, traces, annotations, scores, searches, issues, datasets, and more. The tool catalog is dynamically generated from the Latitude API, so it always stays in sync with the platform.",
+    "developerName": "Latitude",
+    "category": "Productivity",
+    "websiteURL": "https://latitude.so",
+    "privacyPolicyURL": "https://latitude.so/privacy",
+    "termsOfServiceURL": "https://latitude.so/terms",
+    "brandColor": "#0F172A",
+    "composerIcon": "./assets/icon-light.png",
+    "logo": "./assets/icon-light.png"
+  }
+}
