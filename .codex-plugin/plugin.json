@@ -25,9 +25,18 @@
     "longDescription": "Connects Codex to your Latitude workspace via the Latitude MCP server. Once authorized, Codex can read and manage projects, members, keys, traces, annotations, scores, searches, issues, datasets, and more. The tool catalog is dynamically generated from the Latitude API, so it always stays in sync with the platform.",
     "developerName": "Latitude",
     "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
     "websiteURL": "https://latitude.so",
     "privacyPolicyURL": "https://latitude.so/privacy",
     "termsOfServiceURL": "https://latitude.so/terms",
+    "defaultPrompt": [
+      "Show me failing agents from the last 24 hours",
+      "Find traces with high latency in production",
+      "Score the quality of recent agent responses"
+    ],
     "brandColor": "#007fff",
     "composerIcon": "./assets/icon-light.png",
     "logo": "./assets/icon-light.png"

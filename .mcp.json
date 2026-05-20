@@ -1,7 +1,6 @@
 {
-  "mcp_servers": {
+  "mcpServers": {
     "latitude": {
-      "transport": "http",
       "url": "https://api.latitude.so/v1/mcp"
     }
   }

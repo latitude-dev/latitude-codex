@@ -15,11 +15,10 @@ Edit `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.latitude]
-transport = "http"
 url = "https://api.latitude.so/v1/mcp"
 ```
 
-Then run Codex (`codex`), type `/mcp`, select `latitude`, and **Authenticate**. The MCP server uses OAuth 2.1 with Dynamic Client Registration, so the URL alone is enough — the client registers itself automatically.
+Codex auto-detects the streamable HTTP transport from the presence of `url`. Run Codex (`codex`), type `/mcp`, select `latitude`, and **Authenticate** — the MCP server uses OAuth 2.1 with Dynamic Client Registration, so the URL alone is enough.
 
 ## Local development
 
@@ -28,7 +27,7 @@ Codex resolves plugins through a local marketplace file. The fastest path is to 
 ```bash
 # Copy this plugin into a local Codex plugin folder
 mkdir -p ~/.codex/plugins
-cp -R ./codex ~/.codex/plugins/latitude
+cp -R . ~/.codex/plugins/latitude
 ```
 
 Then add or update `~/.agents/plugins/marketplace.json`:
@@ -53,11 +52,12 @@ Restart Codex and the plugin appears in the plugin directory. Enable it and auth
 ## Layout
 
 ```
-codex/
+.
 ├── .codex-plugin/
-│   └── plugin.json     # Manifest (incl. install-surface metadata)
-├── .mcp.json           # Latitude MCP server config (HTTP transport)
+│   └── plugin.json     # Manifest (incl. interface{} block for marketplace listing)
+├── .mcp.json           # Latitude MCP server config (streamable HTTP)
 ├── assets/             # Icons
+├── LICENSE
 └── README.md
 ```
 
